@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-inherit="web.NavBar" t-inherit-mode="extension">
+        <xpath expr="//div[hasclass('o_navbar_apps_menu')]" position="before">
+            <div class="o_sasi_logo_navbar" style="display: flex; align-items: center; padding: 0 10px; height: 100%;">
+                <img src="/openeducat_core/static/src/img/sasi_logo.png" 
+                     alt="SASI" 
+                     style="max-height: 38px; width: auto; object-fit: contain; cursor: pointer;"
+                     onclick="window.location.href='/'"/>
+            </div>
+        </xpath>
+    </t>
+</templates>
